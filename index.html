@@ -32,6 +32,7 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
 @media(max-width:720px){.topinner{gap:10px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.topright{gap:6px}.topright .print{padding:7px 9px}#producto .focusstrip{display:block;padding:14px 16px}#producto .focusstrip h3{font-size:20px}}
 @media(max-width:450px){.topright .print{font-size:10px;padding:7px 8px}.topinner{gap:6px}}
 @media print{.portfolio-table{min-width:0;table-layout:auto}.portfolio-table col{width:auto!important}.portfolio-table th{white-space:normal;font-size:8px}.priority-list{font-size:8px;padding-left:10px;line-height:1.2}.priority-list li+li{margin-top:2px}#producto .focusstrip{padding:10px 12px;margin-top:12px}}
+#frentes .ready b.pending{color:var(--red)}#frentes .ready b.inprogress{color:var(--amber)}
 </style>
 </head>
 <body>
@@ -93,19 +94,17 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
 </section>
 
 <section class="panel" id="frentes" role="tabpanel" aria-labelledby="tab-frentes" hidden>
- <div class="sectionhead"><div><div class="eyebrow">02 · Estatus de los cuatro frentes</div><h2>Febrero comienza hoy.</h2><p>Un checkpoint ejecutivo con criterios de listo, responsables, compromisos y alertas para iniciar el lunes 1 de febrero de 2027.</p></div><div class="decision"><b>Regla de salida</b>No abrir un grupo si faltan condiciones académicas, licencia o capacidad. Rojo requiere respaldo y fecha.</div></div>
- <div class="notice"><strong>Simulación de avance:</strong><span>Los avances y semáforos son un escenario al 22/12/2026. No corresponden a una auditoría real. Validar con los responsables y evidencias antes del comité.</span></div>
+ <div class="sectionhead"><div><div class="eyebrow">02 · Estatus de los cuatro frentes</div><h2>Febrero comienza hoy.</h2><p>Avances, pendientes y tiempo.</p></div><div class="decision"><b>Regla de salida</b>Las asignaciones académicas deben reflejarse el mismo día que las asignaciones en sistema por parte de Programación.</div></div>
  <div class="workfronts">
-  <div class="front"><div class="date">11 dic – 15 ene</div><h3>Docentes asignados</h3><p>Calcular por ciclo, sede, sección y turno; selección e incorporación.</p><div class="ready"><b>Listo:</b> 100% de secciones con docente e ID de acceso.</div><small>Programación · PyO · ETI</small></div>
-  <div class="front"><div class="date">11 dic – 15 ene</div><h3>Sílabos aprobados</h3><p>Actualización técnica y metodológica, consistencia con malla y carga en repositorio.</p><div class="ready"><b>Listo:</b> todos los cursos del bloque con sílabo vigente y aprobado.</div><small>Gestión curricular · DTC · ETI</small></div>
-  <div class="front"><div class="date">Desde 18 dic</div><h3>Cursos Canvas completos</h3><p>Aulas virtuales, materiales y evaluaciones disponibles y auditados.</p><div class="ready"><b>Listo:</b> 100% de cursos auditados sin observaciones.</div><small>Innovación · Coordinación · ETI</small></div>
-  <div class="front"><div class="date">15 dic – 02 ene *</div><h3>Docentes inducidos</h3><p>Capacitación técnica por carrera e inducción institucional a nuevos docentes.</p><div class="ready"><b>Listo:</b> 100% de nuevos docentes inducidos antes del inicio.</div><small>Gestión docente · Sedes · ETI</small></div>
+  <div class="front"><div class="date">hasta el 25 ene (inicio 3 febrero)</div><h3>Docentes asignados</h3><p>Selección, incorporación, inducción, asignación (políticas de asignación).</p><div class="ready"><b class="pending">Pendiente:</b> 100% de secciones con docente e ID de acceso 1 semana antes.</div><small>Programación · GTH · ETI</small></div>
+  <div class="front"><div class="date">15 dic – 31 dic</div><h3>Sílabos aprobados</h3><p>Actualización técnica y metodológica, consistencia con malla y carga en repositorio.</p><div class="ready"><b class="inprogress">En proceso:</b> todos los cursos del bloque con sílabo vigente y aprobado.</div><small>Gestión curricular · DTC · ETI</small></div>
+  <div class="front"><div class="date">hasta el 30 ene</div><h3>Cursos Canvas completos</h3><p>Aulas virtuales, materiales y evaluaciones disponibles y auditados.</p><div class="ready"><b class="pending">Pendiente:</b> 100% de cursos auditados sin observaciones.</div><small>Programación · TI</small></div>
+  <div class="front"><div class="date">hasta el 30 ene</div><h3>Docentes inducidos</h3><p>Capacitación técnica por carrera e inducción institucional a nuevos docentes.</p><div class="ready"><b class="pending">Pendiente:</b> 100% de nuevos docentes inducidos antes del inicio.</div><small>Gestión docente · ETI</small></div>
  </div>
- <p class="footnote">* La PPT registra «15 AL 02 ENE»; se interpreta como 15 de diciembre a 2 de enero para organizar la propuesta. Confirmar fechas con Dirección Académica. Se propone auditoría Canvas final el 22/01 y cierre de inducciones pendientes el 25/01, sin reemplazar los plazos de la PPT.</p>
  <div class="section-title"><h3>Semáforo ejecutivo por carrera</h3><div class="filters" role="group" aria-label="Filtrar carreras por criticidad"><button class="chip active" data-filter="all" aria-pressed="true">Todas</button><button class="chip" data-filter="risk" aria-pressed="false">Requiere respaldo</button><button class="chip" data-filter="launch" aria-pressed="false">Nuevos inicios</button></div></div>
- <div class="legend"><span class="status green">En plazo</span><span class="status amber">En riesgo</span><span class="status red">Requiere respaldo</span><span class="dim">Avance ilustrativo sobre entregables previstos por frente.</span></div>
+ <div class="legend"><span class="status green">En plazo</span><span class="status amber">En riesgo</span><span class="status red">Requiere respaldo</span></div>
  <div class="tablecard" style="margin-top:12px"><div class="table-scroll"><table>
- <thead><tr><th>Carrera</th><th>Docentes</th><th>Sílabos</th><th>Canvas</th><th>Inducción</th><th>Fecha de cierre / foco</th></tr></thead>
+ <thead><tr><th>Carrera</th><th>Docentes</th><th>Sílabos</th><th>Canvas</th><th>Inducción</th><th>Fecha de cierre</th></tr></thead>
  <tbody id="front-rows"></tbody>
  </table></div></div>
  <div class="riskband">
@@ -115,10 +114,10 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
  <div class="section-title"><h3>Ruta crítica hasta el inicio</h3><p>Hitos propuestos sobre el cronograma de Dirección Académica</p></div>
  <div class="timeline">
   <div class="milestone"><b>22–29 dic</b><small>Congelar oferta preliminar y perfiles críticos; revisión del catálogo.</small></div>
-  <div class="milestone"><b>02 ene</b><small>Inducción prevista y plan de recuperación de pendientes.</small></div>
-  <div class="milestone"><b>15 ene</b><small>Docentes con accesos y sílabos aprobados.</small></div>
-  <div class="milestone"><b>22–25 ene</b><small>Auditar Canvas, laboratorios e inducción; resolver rojos.</small></div>
-  <div class="milestone"><b>01 feb</b><small>Inicio · validación Go / No-Go antes de apertura.</small></div>
+  <div class="milestone"><b>31 dic</b><small>Sílabos vigentes y aprobados.</small></div>
+  <div class="milestone"><b>25 ene</b><small>Asignación docente e ID de acceso confirmados.</small></div>
+  <div class="milestone"><b>30 ene</b><small>Canvas auditado, inducción concluida y pendientes resueltos.</small></div>
+  <div class="milestone"><b>03 feb</b><small>Inicio · validación Go / No-Go antes de apertura.</small></div>
  </div>
  <div class="focusstrip"><div><h3>Control semanal sin excepciones invisibles</h3><p>Un responsable, una fecha y una evidencia por frente; escalar cambios de sede o modalidad antes de venderlos.</p></div><button type="button" data-jump="respaldo">Ver respaldo requerido →</button></div>
 </section>
@@ -215,14 +214,14 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
  <li><b>Imágenes adjuntas:</b> menú de cuatro puntos y paleta negro, blanco, magenta; pilares negro/oro; acento naranja reservado a NEXTNET.</li>
  <li><b>Proyección y Meta SISE · Éxito Estudiantil:</b> láminas «Metas de continuidad académica – NOV 26 → FEB 27» y «Próximos ingresos» (pagos al 11/12/2026). Datos desagregados de matrícula y proyección/meta de retención por carrera; venta nueva por carrera distribuida de manera referencial sobre 66 (33 próximos ingresos pagados × 2; no es una meta oficial por carrera). Retención INTER proyectada FEB-27: 501/737 (68,0 %); meta: 518/737 (70,3 %).</li>
   <li><b>SISE_SR_CUPOS_TOTAL-3321254 · PeopleSoft:</b> reporte de cupos, periodo académico 3148; docentes únicos por carrera y en ETI, identificados por IdDocente en las clases activas como instructores principales. DTC/DTP según consolidado informado (14/32). Los 38 + 17 + 22 docentes por carrera representan 77 participaciones y 46 personas únicas; 25 dictan en más de una carrera. Para las nuevas carreras: 3 docentes proyectados por sección de apertura, no incluidos en los 46 vigentes. Estimación sujeta a malla, oferta y disponibilidad.</li>
-  <li><b>Escenario de trabajo:</b> porcentajes de avance, presupuesto, metas de planificación, fechas adicionales y responsables de las otras pestañas son propuestas ilustrativas a validar con las áreas correspondientes.</li>
+  <li><b>Escenario de trabajo:</b> los porcentajes y semáforos de la pestaña 2 se mantienen como valores ilustrativos, pendientes de validación con los responsables; los demás presupuestos, metas de planificación, fechas adicionales y responsables propuestos también requieren validación.</li>
  </ul>
  </details>
  <div class="sourcefoot"><span><strong>ETI · SISE</strong> | Hoja de ruta para conversación y toma de decisiones</span><span>Versión de trabajo · 22 de diciembre de 2026</span></div>
 </div></footer>
 <script>
 const fronts=[
- {code:'DSI',name:'Desarrollo de Sistemas de Información',nums:[94,85,76,65],states:['green','green','green','amber'],date:'15–22 ene',focus:'Terminar inducción y auditoría Canvas.',kind:'classic'},
+ {code:'DSI',name:'Desarrollo de Sistemas de Información',nums:[94,85,76,65],states:['green','green','green','amber'],date:'hasta el 30 ene',focus:'Asegurar programación docente según horas formales',kind:'classic'},
  {code:'CIB',name:'Ciberseguridad',nums:[88,78,62,55],states:['green','amber','amber','amber'],date:'15–22 ene',focus:'Revalidar sílabos y ambientes de práctica.',kind:'classic'},
  {code:'ARC',name:'Redes y Comunicaciones',nums:[72,68,48,45],states:['amber','amber','red','amber'],date:'15–22 ene',focus:'Laboratorio y virtualización: plan de contingencia.',kind:'classic'},
  {code:'CDIA',name:'Ciencia de Datos e IA',nums:[55,64,35,25],states:['red','amber','red','red'],date:'15–25 ene',focus:'Especialistas, aulas, entorno cloud y denominación.',kind:'launch'},
