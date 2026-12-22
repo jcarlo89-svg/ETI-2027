@@ -105,7 +105,7 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
   <div class="front"><div class="date">hasta el 30 ene</div><h3>Docentes inducidos</h3><p>Capacitación técnica por carrera e inducción institucional a nuevos docentes.</p><div class="ready"><b class="pending">Pendiente:</b> 100% de nuevos docentes inducidos antes del inicio.</div><small>Gestión docente · ETI</small></div>
  </div>
  <div class="section-title"><h3>Semáforo ejecutivo por carrera</h3><div class="filters" role="group" aria-label="Filtrar carreras por criticidad"><button class="chip active" data-filter="all" aria-pressed="true">Todas</button><button class="chip" data-filter="risk" aria-pressed="false">Requiere respaldo</button><button class="chip" data-filter="launch" aria-pressed="false">Nuevos inicios</button></div></div>
- <div class="legend"><span class="status green">En plazo · 70–100 %</span><span class="status amber">En seguimiento · 50–69 %</span><span class="status red">En riesgo · &lt; 50 %</span><div class="front-overall" title="Promedio simple referencial de los 20 indicadores de las cinco carreras, independiente del filtro"><span>Avance general</span><strong id="front-overall">68,3 %</strong></div></div>
+ <div class="legend"><span class="status green">En plazo · 70–100 %</span><span class="status amber">En riesgo · 50–69 %</span><span class="status red">Requiere respaldo · &lt; 50 %</span><div class="front-overall" title="Promedio simple referencial de los 20 indicadores de las cinco carreras, independiente del filtro"><span>Avance general</span><strong id="front-overall">68,3 %</strong></div></div>
  <div class="tablecard" style="margin-top:12px"><div class="table-scroll"><table>
  <thead><tr><th>Carrera</th><th>Docentes</th><th>Sílabos</th><th>Canvas</th><th>Inducción</th><th>Fecha de cierre</th></tr></thead>
  <tbody id="front-rows"></tbody>
@@ -210,7 +210,7 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
  <li><b>Imágenes adjuntas:</b> menú de cuatro puntos y paleta negro, blanco, magenta; pilares negro/oro; acento naranja reservado a NEXTNET.</li>
  <li><b>Proyección y Meta SISE · Éxito Estudiantil:</b> láminas «Metas de continuidad académica – NOV 26 → FEB 27» y «Próximos ingresos» (pagos al 11/12/2026). Datos desagregados de matrícula y proyección/meta de retención por carrera; venta nueva por carrera distribuida de manera referencial sobre 66 (33 próximos ingresos pagados × 2; no es una meta oficial por carrera). Retención INTER proyectada FEB-27: 501/737 (68,0 %); meta: 518/737 (70,3 %).</li>
   <li><b>SISE_SR_CUPOS_TOTAL-3321254 · PeopleSoft:</b> reporte de cupos, periodo académico 3148; docentes únicos por carrera y en ETI, identificados por IdDocente en las clases activas como instructores principales. DTC/DTP según consolidado informado (14/32). Los 38 + 17 + 22 docentes por carrera representan 77 participaciones y 46 personas únicas; 25 dictan en más de una carrera. Para las nuevas carreras: 3 docentes proyectados por sección de apertura, no incluidos en los 46 vigentes. Estimación sujeta a malla, oferta y disponibilidad.</li>
-  <li><b>Escenario de trabajo:</b> los porcentajes de avance de la pestaña 2 son estimaciones referenciales ajustadas para planificación y requieren validación; criterio de clasificación: En plazo (70 % o más), En seguimiento (50 % a menos de 70 %), En riesgo (menos de 50 %); los estados y fechas de cierre se actualizaron según las indicaciones de planificación; los porcentajes de Docentes de Redes y de Sílabos de Ciencia de Datos e IA y Desarrollo de Software son estimaciones referenciales, no mediciones reales; los demás presupuestos, metas de planificación, fechas adicionales y responsables propuestos también requieren validación.</li>
+  <li><b>Escenario de trabajo:</b> los porcentajes de avance de la pestaña 2 son estimaciones referenciales ajustadas para planificación y requieren validación; criterio de clasificación: En plazo (70 % o más), En riesgo (50 % a menos de 70 %), Requiere respaldo (menos de 50 %); los estados y fechas de cierre se actualizaron según las indicaciones de planificación; los porcentajes de Docentes de Redes y de Sílabos de Ciencia de Datos e IA y Desarrollo de Software son estimaciones referenciales, no mediciones reales; los demás presupuestos, metas de planificación, fechas adicionales y responsables propuestos también requieren validación.</li>
  </ul>
  </details>
  <div class="sourcefoot"><span><strong>ETI · SISE</strong> | Hoja de ruta para conversación y toma de decisiones</span><span>Versión de trabajo · 22 de diciembre de 2026</span></div>
@@ -223,7 +223,7 @@ const fronts=[
  {code:'CDIA',name:'Ciencia de Datos e IA',nums:[70,20,65,62],date:'hasta el 22 ene',focus:'Asegurar programación docente según horas formales',kind:'launch'},
  {code:'DSW',name:'Desarrollo de Software',nums:[80,22,72,66],date:'hasta el 22 ene',focus:'Asegurar programación docente según horas formales',kind:'launch'}
 ];
-const statusLabels={green:'En plazo',amber:'En seguimiento',red:'En riesgo'};
+const statusLabels={green:'En plazo',amber:'En riesgo',red:'Requiere respaldo'};
 const classifyFront=n=>n>=70?'green':n>=50?'amber':'red';
 fronts.forEach(f=>{f.states=f.nums.map(classifyFront)});
 const frontAdvances=fronts.flatMap(f=>f.nums);
