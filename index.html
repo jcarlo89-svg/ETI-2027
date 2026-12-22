@@ -33,6 +33,8 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
 @media(max-width:450px){.topright .print{font-size:10px;padding:7px 8px}.topinner{gap:6px}}
 @media print{.portfolio-table{min-width:0;table-layout:auto}.portfolio-table col{width:auto!important}.portfolio-table th{white-space:normal;font-size:8px}.priority-list{font-size:8px;padding-left:10px;line-height:1.2}.priority-list li+li{margin-top:2px}#producto .focusstrip{padding:10px 12px;margin-top:12px}}
 #frentes .ready b.pending{color:var(--red)}#frentes .ready b.inprogress{color:var(--amber)}
+#frentes .riskband{margin-bottom:24px}#front-empty[hidden]{display:none!important}
+@media print{#front-empty{display:none!important}}
 </style>
 </head>
 <body>
@@ -106,20 +108,13 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
  <div class="tablecard" style="margin-top:12px"><div class="table-scroll"><table>
  <thead><tr><th>Carrera</th><th>Docentes</th><th>Sílabos</th><th>Canvas</th><th>Inducción</th><th>Fecha de cierre</th></tr></thead>
  <tbody id="front-rows"></tbody>
+ <tbody id="front-empty" hidden><tr><td colspan="6" style="text-align:center;padding:18px;color:var(--muted)">No hay carreras que requieran respaldo en el semáforo.</td></tr></tbody>
  </table></div></div>
  <div class="riskband">
-  <div class="riskbox"><h4>Alerta crítica · Nuevos productos</h4><p>Datos e IA: cerrar perfiles especializados y laboratorios cloud. Software: terminar revisión de aulas y pipeline de evaluación. Product owner, Curricular e Innovación deben validar alcance antes de liberar publicidad.</p></div>
-  <div class="riskbox"><h4>Alerta de consistencia curricular y comercial</h4><p>Verificar la página de malla de Ciberseguridad (aparece «Proyecto Capstone: Redes»); reordenar las láminas de mallas de Datos e IA y Software del PDF. Validar nombres, promesas, versión y certificaciones antes de entregar a Ventas.</p></div>
+  <div class="riskbox"><h4>Alerta crítica · Nuevos productos</h4><p>Datos e IA + Desarrollo de software: realizar capacitaciones de diferenciales con Producto + Ventas y desplegar charlas pendientes a ventas nuevas.</p></div>
+  <div class="riskbox"><h4>Alerta de consistencia curricular y comercial</h4><p>Verificar nuevas fechas de cambios de malla y asegurar máxima difusión (foco en digital) de Redes.</p></div>
  </div>
- <div class="section-title"><h3>Ruta crítica hasta el inicio</h3><p>Hitos propuestos sobre el cronograma de Dirección Académica</p></div>
- <div class="timeline">
-  <div class="milestone"><b>22–29 dic</b><small>Congelar oferta preliminar y perfiles críticos; revisión del catálogo.</small></div>
-  <div class="milestone"><b>31 dic</b><small>Sílabos vigentes y aprobados.</small></div>
-  <div class="milestone"><b>25 ene</b><small>Asignación docente e ID de acceso confirmados.</small></div>
-  <div class="milestone"><b>30 ene</b><small>Canvas auditado, inducción concluida y pendientes resueltos.</small></div>
-  <div class="milestone"><b>03 feb</b><small>Inicio · validación Go / No-Go antes de apertura.</small></div>
- </div>
- <div class="focusstrip"><div><h3>Control semanal sin excepciones invisibles</h3><p>Un responsable, una fecha y una evidencia por frente; escalar cambios de sede o modalidad antes de venderlos.</p></div><button type="button" data-jump="respaldo">Ver respaldo requerido →</button></div>
+
 </section>
 
 <section class="panel" id="ejes" role="tabpanel" aria-labelledby="tab-ejes" hidden>
@@ -214,18 +209,18 @@ main{padding-top:34px;padding-bottom:45px}.panel[hidden]{display:none}.panel{ani
  <li><b>Imágenes adjuntas:</b> menú de cuatro puntos y paleta negro, blanco, magenta; pilares negro/oro; acento naranja reservado a NEXTNET.</li>
  <li><b>Proyección y Meta SISE · Éxito Estudiantil:</b> láminas «Metas de continuidad académica – NOV 26 → FEB 27» y «Próximos ingresos» (pagos al 11/12/2026). Datos desagregados de matrícula y proyección/meta de retención por carrera; venta nueva por carrera distribuida de manera referencial sobre 66 (33 próximos ingresos pagados × 2; no es una meta oficial por carrera). Retención INTER proyectada FEB-27: 501/737 (68,0 %); meta: 518/737 (70,3 %).</li>
   <li><b>SISE_SR_CUPOS_TOTAL-3321254 · PeopleSoft:</b> reporte de cupos, periodo académico 3148; docentes únicos por carrera y en ETI, identificados por IdDocente en las clases activas como instructores principales. DTC/DTP según consolidado informado (14/32). Los 38 + 17 + 22 docentes por carrera representan 77 participaciones y 46 personas únicas; 25 dictan en más de una carrera. Para las nuevas carreras: 3 docentes proyectados por sección de apertura, no incluidos en los 46 vigentes. Estimación sujeta a malla, oferta y disponibilidad.</li>
-  <li><b>Escenario de trabajo:</b> los porcentajes y semáforos de la pestaña 2 se mantienen como valores ilustrativos, pendientes de validación con los responsables; los demás presupuestos, metas de planificación, fechas adicionales y responsables propuestos también requieren validación.</li>
+  <li><b>Escenario de trabajo:</b> los porcentajes de avance de la pestaña 2 se mantienen como valores ilustrativos, pendientes de validación; los estados «En plazo» y fechas de cierre se actualizaron según las indicaciones de planificación; los demás presupuestos, metas de planificación, fechas adicionales y responsables propuestos también requieren validación.</li>
  </ul>
  </details>
  <div class="sourcefoot"><span><strong>ETI · SISE</strong> | Hoja de ruta para conversación y toma de decisiones</span><span>Versión de trabajo · 22 de diciembre de 2026</span></div>
 </div></footer>
 <script>
 const fronts=[
- {code:'DSI',name:'Desarrollo de Sistemas de Información',nums:[94,85,76,65],states:['green','green','green','amber'],date:'hasta el 30 ene',focus:'Asegurar programación docente según horas formales',kind:'classic'},
- {code:'CIB',name:'Ciberseguridad',nums:[88,78,62,55],states:['green','amber','amber','amber'],date:'15–22 ene',focus:'Revalidar sílabos y ambientes de práctica.',kind:'classic'},
- {code:'ARC',name:'Redes y Comunicaciones',nums:[72,68,48,45],states:['amber','amber','red','amber'],date:'15–22 ene',focus:'Laboratorio y virtualización: plan de contingencia.',kind:'classic'},
- {code:'CDIA',name:'Ciencia de Datos e IA',nums:[55,64,35,25],states:['red','amber','red','red'],date:'15–25 ene',focus:'Especialistas, aulas, entorno cloud y denominación.',kind:'launch'},
- {code:'DSW',name:'Desarrollo de Software',nums:[70,74,50,40],states:['amber','amber','red','amber'],date:'15–25 ene',focus:'Aulas, QA, despliegue y docentes.',kind:'launch'}
+ {code:'DSI',name:'Desarrollo de Sistemas de Información',nums:[94,85,76,65],states:['green','green','green','green'],date:'hasta el 30 ene',focus:'Asegurar programación docente según horas formales',kind:'classic'},
+ {code:'CIB',name:'Ciberseguridad',nums:[88,78,62,55],states:['green','green','green','green'],date:'hasta el 30 ene',focus:'Asegurar programación docente según horas formales',kind:'classic'},
+ {code:'ARC',name:'Redes y Comunicaciones',nums:[72,68,48,45],states:['green','green','green','green'],date:'hasta el 30 ene',focus:'Evitar cambios de modalidad y de sede',kind:'classic'},
+ {code:'CDIA',name:'Ciencia de Datos e IA',nums:[55,64,35,25],states:['green','green','green','green'],date:'hasta el 30 ene',focus:'Asegurar programación docente según horas formales',kind:'launch'},
+ {code:'DSW',name:'Desarrollo de Software',nums:[70,74,50,40],states:['green','green','green','green'],date:'hasta el 30 ene',focus:'Asegurar programación docente según horas formales',kind:'launch'}
 ];
 const statusLabels={green:'En plazo',amber:'En riesgo',red:'Requiere respaldo'};
 const tbody=document.getElementById('front-rows');
@@ -237,6 +232,7 @@ fronts.forEach(f=>{
 document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{
  document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});
  document.querySelectorAll('.filter-row').forEach(row=>{row.hidden=btn.dataset.filter==='risk'?row.dataset.risk!=='true':btn.dataset.filter==='launch'?row.dataset.kind!=='launch':false});
+ document.getElementById('front-empty').hidden=[...document.querySelectorAll('#front-rows .filter-row')].some(row=>!row.hidden);
 }));
 const tabs=[...document.querySelectorAll('[role=tab]')];
 function showTab(key,{scroll=false,hash=true,focus=false}={}){
